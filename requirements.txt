@@ -1,0 +1,14 @@
+# requirements_updated.txt
+streamlit==1.35.0
+moviepy==1.0.3
+PyPDF2==3.0.1
+python-dotenv==1.0.0
+Pillow  # Remove version constraint
+ffmpeg-python==0.2.0
+requests==2.31.0
+numpy==1.26.4  # Latest compatible with Python 3.13
+gTTS==2.5.1
+pyttsx3==2.71
+pydub==0.25.1
+imageio==2.34.1
+imageio-ffmpeg==0.4.9
