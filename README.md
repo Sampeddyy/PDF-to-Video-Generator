@@ -2,7 +2,7 @@
 ![MIT License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
-# Audio-to-Video-Generator
+# PDF-to-Video-Generator
 A Python-based tool that converts written scripts into narrated videos using AI voiceovers and stock footage — fully automated from PDF to MP4.
 
 
